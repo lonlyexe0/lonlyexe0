@@ -1,6 +1,4 @@
-# Hi, I'm Sertuğ 👋
-
-## Student Developer from Türkiye 🇹🇷
+# Hi, I'm Sertuğ 
 
 I build the tools I want to use myself: a Dynamic Island for my MacBook's notch, Android games on the Mac, a second screen over Wi-Fi. If something is missing from my setup, I write it.
 
