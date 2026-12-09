@@ -19,17 +19,14 @@ Ship it, use it     → I use what I build every day and fix what annoys me
 ### 🏝️ [Ada](https://github.com/lonlyexe0/Ada) · Swift / SwiftUI
 A Dynamic Island for the MacBook notch. Now playing with **synced lyrics**, swipe to skip tracks, charging alerts, a file shelf with AirDrop, clipboard history, and a **Claude Code live activity** that lets you answer permission requests right from the notch.
 
-### 🎮 liwmac · Rust / egui
-The macOS port of [liwinux](https://github.com/Liwinux-Project/liwinux): Android games on a Mac with keyboard and mouse mapped to touches. It drives Google's Android emulator over **gRPC**, sets up Android from inside the app (no Android Studio, no Java), and runs several Android versions side by side.
+### 🎮 [liwinux](https://github.com/Liwinux-Project/liwinux) · Rust / egui
+I'm part of the **[Liwinux-Project](https://github.com/Liwinux-Project)** team, working on **liwmac**, the macOS branch of liwinux: Android games on a Mac with keyboard and mouse mapped to touches. It drives Google's Android emulator over **gRPC**, sets up Android from inside the app (no Android Studio, no Java), and runs several Android versions side by side.
 
 ### 🖥️ [Screen-t](https://github.com/lonlyexe0/Screen-t) · C# / WPF
 Turns another device into a second monitor for Windows over the local network. Low-latency capture with **DXGI Desktop Duplication**, virtual display support, and a Linux client.
 
 ### 🧠 [NovaAGI](https://github.com/lonlyexe0/NovaAGI) · Python
 A small self-growing language model: it **expands its own network** when learning stalls, remembers conversations and learns from Wikipedia.
-
-### 🏗️ İmar · Unity / C# *(in progress)*
-A city-building game where you run the municipality: zoning, permits and the bureaucracy behind the skyline.
 
 ---
 
@@ -58,9 +55,8 @@ A city-building game where you run the municipality: zoning, permits and the bur
 
 ## 🔭 Right Now
 
-🏗️ Building the next phase of **İmar**  
+🎮 Building **liwmac**, the macOS branch of liwinux, at **Liwinux-Project**  
 🏝️ Polishing **Ada**, the notch app I use every day  
-🎮 Bringing **liwmac** closer to its Linux sibling  
 
 ---
 
