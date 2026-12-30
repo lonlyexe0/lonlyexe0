@@ -1,8 +1,8 @@
-# Hi, I'm Sertuğ 
+# Hi, I'm Sertuğ
 
 I build the tools I want to use myself: a Dynamic Island for my MacBook's notch, Android games on the Mac, a second screen over Wi-Fi. If something is missing from my setup, I write it.
 
-### 🎯 How I Work
+### How I Work
 
 ```
 Scratch my own itch → Every project starts with "why doesn't this exist?"
@@ -12,23 +12,25 @@ Ship it, use it     → I use what I build every day and fix what annoys me
 
 ---
 
-## 🚀 Projects
+## Projects
 
-### 🏝️ [Ada](https://github.com/lonlyexe0/Ada) · Swift / SwiftUI
+### [Ada](https://github.com/lonlyexe0/Ada) · Swift / SwiftUI
 A Dynamic Island for the MacBook notch. Now playing with **synced lyrics**, swipe to skip tracks, charging alerts, a file shelf with AirDrop, clipboard history, and a **Claude Code live activity** that lets you answer permission requests right from the notch.
 
-### 🎮 [liwinux](https://github.com/Liwinux-Project/liwinux) · Rust / egui
+<img src="https://raw.githubusercontent.com/lonlyexe0/Ada/main/docs/images/expanded.png" alt="Ada expanded from the MacBook notch" width="550" />
+
+### [liwinux](https://github.com/Liwinux-Project/liwinux) · Rust / egui
 I'm part of the **[Liwinux-Project](https://github.com/Liwinux-Project)** team, working on **liwmac**, the macOS branch of liwinux: Android games on a Mac with keyboard and mouse mapped to touches. It drives Google's Android emulator over **gRPC**, sets up Android from inside the app (no Android Studio, no Java), and runs several Android versions side by side.
 
-### 🖥️ [Screen-t](https://github.com/lonlyexe0/Screen-t) · C# / WPF
+### [Screen-t](https://github.com/lonlyexe0/Screen-t) · C# / WPF
 Turns another device into a second monitor for Windows over the local network. Low-latency capture with **DXGI Desktop Duplication**, virtual display support, and a Linux client.
 
-### 🧠 [NovaAGI](https://github.com/lonlyexe0/NovaAGI) · Python
+### [NovaAGI](https://github.com/lonlyexe0/NovaAGI) · Python
 A small self-growing language model: it **expands its own network** when learning stalls, remembers conversations and learns from Wikipedia.
 
 ---
 
-## 💻 Tech Stack
+## Tech Stack
 
 ### Languages
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
@@ -51,19 +53,16 @@ A small self-growing language model: it **expands its own network** when learnin
 
 ---
 
-## 🔭 Right Now
+## Right Now
 
-🎮 Building **liwmac**, the macOS branch of liwinux, at **Liwinux-Project**  
-🏝️ Polishing **Ada**, the notch app I use every day  
+Building **liwmac**, the macOS branch of liwinux, at **Liwinux-Project**  
+Polishing **Ada**, the notch app I use every day  
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=lonlyexe0&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lonlyexe0&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=lonlyexe0&theme=tokyonight&hide_border=true" />
 
